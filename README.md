@@ -10,6 +10,7 @@ A C++ program that encrypts and decrypts text using Caesar and substitution ciph
 - **File mode:** decrypts an entire text file and writes the result to a new file, keeping the original style.
 
 **Tools:** C++, VS Code, Git, fstream / sstream / vector
+
 <img width="326" height="275" alt="image" src="https://github.com/user-attachments/assets/02ae53ff-5aaa-48ca-b9fe-086792fea569" />
 
 
