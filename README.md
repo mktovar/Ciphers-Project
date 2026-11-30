@@ -11,6 +11,10 @@ A C++ program that encrypts and decrypts text using Caesar and substitution ciph
 
 **Tools:** C++, VS Code, Git, fstream / sstream / vector
 
+## Challenges & Results
+Hill climbing was hard to understand initially. Running it numerous times from different keys and keeping the best one fixed that. Another issue was punctuation getting lost in file mode, which I fixed by only substituting letters and copying everything else through unchanged. In the end, the program decrypts  paragraphs of substitution-cipher text.
+
+
 <img width="326" height="275" alt="image" src="https://github.com/user-attachments/assets/02ae53ff-5aaa-48ca-b9fe-086792fea569" />
 
 
